@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_17",
+  "package": "fr.meulti.buttonphysics.client.mixin",
+  "refmap": "buttonphysics.mixin-refmap.json",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "AbstractWidgetAccessor",
+    "AbstractWidgetMixin",
+    "ScreenMixin"
+  ]
+}
